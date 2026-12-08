@@ -2,7 +2,7 @@
 
 **AI Backend Developer** | LLM Agent, RAG, Backend API | Java, Python, SQL | Spring Boot, FastAPI, LangGraph
 
-Java와 Python으로 AI 서비스의 백엔드를 만듭니다.<br>
+Java와 Python으로 AI 서비스 백엔드를 개발합니다.<br>
 동국대학교 컴퓨터·AI학부에서 공부하며 SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정(862시간)을 이수하고 있습니다.
 
 ## Projects
