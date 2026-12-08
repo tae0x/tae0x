@@ -1,0 +1,10 @@
+# 비밀 값과 키 파일
+.env
+.env.*
+*.pem
+*.key
+
+# OS, 편집기
+.DS_Store
+.idea/
+.vscode/
