@@ -2,8 +2,6 @@
 
 **AI Backend Developer** | LLM Agent, RAG, Backend API | Java, Python, SQL | Spring Boot, FastAPI, LangGraph
 
-Java와 Python으로 AI 서비스 백엔드를 개발합니다.
-
 ## Projects
 
 **수수료 감사 AI Agent** | SKALA 최종 프로젝트, 6인 팀, BE와 AI/Data 담당 | 2026.11 ~ 2026.12
@@ -32,7 +30,7 @@ Java와 Python으로 AI 서비스 백엔드를 개발합니다.
 
 ## Education
 
-- 동국대학교 컴퓨터·AI학부 (2024.03 ~ 2027.02)
+- 동국대학교 컴퓨터공학과 (현 컴퓨터·AI학부) (2024.03 ~ 2027.02)
 - SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정 이수, 862시간 (2026.07 ~ 2026.12)
 
 ## Certifications
