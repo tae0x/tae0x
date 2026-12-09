@@ -2,8 +2,7 @@
 
 **AI Backend Developer** | LLM Agent, RAG, Backend API | Java, Python, SQL | Spring Boot, FastAPI, LangGraph
 
-Java와 Python으로 AI 서비스 백엔드를 개발합니다.<br>
-동국대학교 컴퓨터·AI학부에서 공부하며 SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정(862시간)을 이수하고 있습니다.
+Java와 Python으로 AI 서비스 백엔드를 개발합니다.
 
 ## Projects
 
@@ -30,6 +29,11 @@ Java와 Python으로 AI 서비스 백엔드를 개발합니다.<br>
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+
+## Education
+
+- 동국대학교 컴퓨터·AI학부 (2024.03 ~ 2027.02)
+- SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정, 862시간 (2026.07 ~ 2026.12)
 
 ## Certifications
 
