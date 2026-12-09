@@ -33,7 +33,7 @@ Java와 Python으로 AI 서비스 백엔드를 개발합니다.
 ## Education
 
 - 동국대학교 컴퓨터·AI학부 (2024.03 ~ 2027.02)
-- SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정, 862시간 (2026.07 ~ 2026.12)
+- SKALA(SK AX AI Leader Academy) 4기 AI 풀스택 과정 이수, 862시간 (2026.07 ~ 2026.12)
 
 ## Certifications
 
