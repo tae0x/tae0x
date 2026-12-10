@@ -17,6 +17,13 @@
 - 전방 80도를 광선 60개로 훑는 LiDAR를 구현했습니다.
 - 3인 팀으로 실제 보트를 만들며 OpenCV HSV 콘 인식으로 항로 목표를 잡는 코드를 ROS에 연결했습니다.
 
+**낚시성 정보 탐지 도구 (Click-bait Seeker)** | 동국대학교 공개SW프로젝트, 4인 팀 | 2024.09 ~ 2024.12<br>
+`Chrome Extension` `Spring Boot` `PyTorch` `MongoDB` `Selenium`
+- 링크에 마우스를 올리면 뉴스 기사나 게시글이 낚시성일 확률을 보여 주는 크롬 확장 프로그램입니다.
+- 자모 분리 FastText 임베딩과 Transformer 모델로 제목과 본문을 함께 읽어 확률을 계산합니다(테스트 F1 92.36%).
+- attention으로 판단 근거 문장을 강조하고, 확률이 50%를 넘으면 OpenAI로 해설을 붙입니다.
+- Chrome 웹 스토어에 배포했고, 코드는 [팀 저장소](https://github.com/CSID-DGU/2024-02-CSC4004-2-2-NewEngineeringCenterGhost)에 공개돼 있습니다.
+
 ## Skills
 
 - Languages: Java, Python, SQL
