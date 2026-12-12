@@ -1,7 +1,3 @@
-# Taeho Jeong (정태호)
-
-[LinkedIn](https://www.linkedin.com/in/taeho-jeong-39aabb443/)
-
 ## Projects
 
 **수수료 감사 AI Agent** | SKALA 최종 프로젝트, 6인 팀, BE와 AI/Data 담당 | 2026.11 ~ 2026.12<br>
