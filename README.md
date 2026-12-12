@@ -16,7 +16,7 @@
 - Unity, C#으로 자율운항 보트 시뮬레이터를 만들었습니다.
 - 웨이포인트 구간은 A*로, 랜덤 장애물 구간은 LiDAR와 APF로 주행합니다.
 - LiDAR는 전방 75도를 광선 90개로 훑는 Raycast로 구현했습니다.
-- 3인 팀으로 실제 보트 제작에도 참여했습니다.
+- 3인 팀으로 KABOAT 2025 대회 참가를 위한 실제 보트 제작에도 참여했습니다.
 
 **낚시성 정보 탐지 도구 (Click-bait Seeker)** | 동국대학교 공개SW프로젝트, 4인 팀, FE와 BE 담당 | 2024.09 ~ 2024.12<br>
 `Chrome Extension` `Spring Boot` `PyTorch` `MongoDB` `Selenium`
