@@ -21,6 +21,15 @@
 - attention으로 판단 근거 문장을 강조하고, 확률이 50%를 넘으면 OpenAI로 해설을 붙입니다.
 - Chrome 웹 스토어에 배포했습니다.
 
+## Open Source
+
+**[opencv/opencv_contrib #4143](https://github.com/opencv/opencv_contrib/pull/4143)** | Julia 바인딩 빌드 오류 수정, 2인 | 2026.06 ~ 2026.09 병합<br>
+`C++` `CMake` `Python` `Docker`
+- 최신 OpenCV에서 Julia 바인딩이 빌드되지 않는 문제를 [이슈 #4142](https://github.com/opencv/opencv_contrib/issues/4142)로 올렸습니다.
+- 직전 커밋과 비교해, RotatedRect가 바인딩 대상이 되면서 손으로 매핑한 코드와 자동 생성 코드가 겹친 것이 원인임을 찾았습니다.
+- 손으로 매핑한 타입은 생성기가 다시 만들지 않게 하고, 다른 언어 바인딩과 같은 전처리 정의를 생성기에 넘기도록 고쳤습니다.
+- 팀원이 최신 Julia, CxxWrap 호환 처리를 맡았고, 메인테이너 리뷰를 반영해 4.x 브랜치에 병합됐습니다.
+
 ## Skills
 
 - Languages: Java, Python, SQL
