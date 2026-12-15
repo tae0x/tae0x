@@ -46,8 +46,4 @@
 
 ## Certifications
 
-- 리눅스마스터 2급 | 2026.12
-- AICE Associate | 2026.10
-- 정보처리기사 | 2026.09
-- ADsP (데이터 분석 준전문가) | 2026.08
-- SQLD (SQL 개발자) | 2026.03
+- 정보처리기사, 리눅스마스터 2급, SQLD, ADsP, AICE Associate
